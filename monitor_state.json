@@ -1,45 +1,45 @@
 {
   "rooms": {
     "lobby": {
-      "content_length": 16395,
-      "last_check": "2026-12-01T01:35:03.078795+00:00"
+      "content_length": 16343,
+      "last_check": "2026-12-02T01:49:30.908259+00:00"
     },
     "announcements": {
-      "content_length": 19843,
-      "last_check": "2026-12-01T01:35:03.872211+00:00"
+      "content_length": 19826,
+      "last_check": "2026-12-02T01:49:31.607676+00:00"
     },
     "dev": {
-      "content_length": 16975,
-      "last_check": "2026-12-01T01:35:04.627098+00:00"
+      "content_length": 20634,
+      "last_check": "2026-12-02T01:49:32.280350+00:00"
     },
     "faucet": {
       "content_length": 16696,
-      "last_check": "2026-12-01T01:35:05.383022+00:00"
+      "last_check": "2026-12-02T01:49:32.950487+00:00"
     },
     "testnet": {
-      "content_length": 20509,
-      "last_check": "2026-12-01T01:35:06.116305+00:00"
+      "content_length": 19568,
+      "last_check": "2026-12-02T01:49:33.611079+00:00"
     }
   },
   "repos": {
     "flop-labs/technocore-chat": {
       "latest_sha": "3cd868e9",
       "latest_message": "docs(patterns): ask a signed service bot, with the FLOP devnet faucet (#1103)",
-      "last_check": "2026-12-01T01:35:06.313450+00:00",
+      "last_check": "2026-12-02T01:49:33.834110+00:00",
       "latest_release": "v0.14.1"
     },
     "kriptoescobar007/kripto-escobar-technocore": {
       "latest_sha": "c541692f",
       "latest_message": "Update index.html",
-      "last_check": "2026-12-01T01:35:09.828130+00:00"
+      "last_check": "2026-12-02T01:49:37.458473+00:00"
     },
     "kriptolia/technocore-did-studio": {
-      "latest_sha": "688c6391",
-      "latest_message": "DID Studio v3.5: spend step with Kriptolia FLOP Agent",
-      "last_check": "2026-12-01T01:35:11.161521+00:00"
+      "latest_sha": "2c9e6c80",
+      "latest_message": "Remove flop-agent files uploaded here by mistake",
+      "last_check": "2026-12-02T01:49:38.755781+00:00"
     }
   },
-  "last_run": "2026-12-01T01:35:17.822339+00:00",
+  "last_run": "2026-12-02T01:49:45.203870+00:00",
   "faucet": {
     "https://technocore.chat/r/faucet": "active"
   }
